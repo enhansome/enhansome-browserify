@@ -19,7 +19,7 @@
             "open_issues": 386,
             "owner": "browserify",
             "repo": "browserify",
-            "stars": 14690,
+            "stars": 14693,
             "topics": [
               "browser",
               "bundler",
@@ -47,7 +47,7 @@
             "open_issues": 386,
             "owner": "browserify",
             "repo": "browserify",
-            "stars": 14690,
+            "stars": 14693,
             "topics": [
               "browser",
               "bundler",
@@ -395,7 +395,7 @@
                 "open_issues": 59,
                 "owner": "feross",
                 "repo": "buffer",
-                "stars": 1896,
+                "stars": 1897,
                 "topics": [
                   "browser",
                   "browserify",
@@ -422,7 +422,7 @@
                 "open_issues": 6,
                 "owner": "browserify",
                 "repo": "stream-browserify",
-                "stars": 106,
+                "stars": 107,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:20:24.187Z"
@@ -474,7 +474,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:02:32.114Z",
+    "last_updated": "2026-12-02T23:20:10.821Z",
     "original_repository_info": {
       "archived": false,
       "description": ":crystal_ball: A curated list of awesome Browserify resources, libraries, and tools.",
